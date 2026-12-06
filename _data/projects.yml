@@ -1,0 +1,77 @@
+# Projects shown on /research/.
+# Add a GitHub link to any project by adding a line under `links`, e.g.
+#   - label: "GitHub"
+#     url: "https://github.com/jessicawitte92/REPO-NAME"
+
+- title: "AI STORIES"
+  period: "2026–"
+  meta: "Center for Digital Narrative, University of Bergen"
+  description: "Running experiments to understand how large language models construct narratives, and how AI-generated stories differ from human-authored ones."
+  links:
+    - label: "Preprint"
+      url: "https://doi.org/10.13140/RG.2.2.30485.28646"
+
+- title: "OCR and language models"
+  period: "2025–"
+  meta: "DISKAH Fellowship, Digital Skills in Arts and Humanities Network"
+  description: "Testing whether large language models can correct OCR errors in historical newspaper archives, and where accuracy and ethics pull in different directions."
+
+- title: "HAZEL"
+  period: "2023–25"
+  meta: "University of Edinburgh with Historic England"
+  description: "A pilot generative AI assistant for the authors of Historic England's heritage guidance documents, built to make the guidance more accessible."
+  links:
+    - label: "Paper (Heritage, 2025)"
+      url: "https://doi.org/10.3390/heritage8120513"
+
+- title: "Extreme Sentiments"
+  period: "2022–24"
+  meta: "Heritage Minds Lab, University of Edinburgh"
+  description: "Analysing emotion in social media discussion of the ancient past, including debates about national identity around Brexit."
+  links:
+    - label: "Paper (PLOS ONE, 2024)"
+      url: "https://doi.org/10.1371/journal.pone.0308919"
+
+- title: "r/Antiwork"
+  period: "2023–"
+  meta: "With A. Stillman"
+  description: "Text analytics of how a Reddit community rose and fell, and a test of whether language models can reliably code calls to action in its posts."
+  links:
+    - label: "Paper (IEEE BESC, 2023)"
+      url: "https://doi.org/10.1109/besc59560.2023.10386347"
+    - label: "Preprint"
+      url: "https://doi.org/10.13140/RG.2.2.20478.55366"
+
+- title: "NovelTM"
+  period: "2017–20"
+  meta: "University of Illinois Urbana-Champaign (PI: Ted Underwood)"
+  description: "Datasets of English-language fiction from 1700 to 2009, built from HathiTrust metadata, and a model that categorises novels by genre."
+  links:
+    - label: "Paper (Journal of Cultural Analytics)"
+      url: "https://doi.org/10.7910/DVN/B4D4H3"
+    - label: "Data (Zenodo)"
+      url: "https://doi.org/10.5281/zenodo.3766610"
+    - label: "HathiTrust blog"
+      url: "https://www.hathitrust.org/blogs/love-data-week-part-ii-hathitrust-derived-data/"
+
+- title: "Open training materials"
+  period: "2023–25"
+  meta: "University of Edinburgh"
+  description: "Course and workshop materials on web scraping, including its legal and ethical issues, and on social media research in R, shared openly."
+  links:
+    - label: "Web Scraping in R"
+      url: "https://doi.org/10.5281/zenodo.14041963"
+    - label: "Legal and Ethical Issues in Web Scraping"
+      url: "https://doi.org/10.5281/zenodo.14041959"
+    - label: "R for Social Media Research"
+      url: "https://doi.org/10.5281/zenodo.14041894"
+
+- title: "The Welsh Fasting Girls"
+  period: "PhD"
+  meta: "University of Illinois Urbana-Champaign"
+  description: "A literary, digital and medical history of anorexia in the nineteenth century, including the Welsh Fasting Girls."
+  links:
+    - label: "Article (Journal of Literature and Science, 2020)"
+      url: "https://doi.org/10.12929/jls.13.2.02"
+    - label: "ARTE documentary segment"
+      url: "https://arte.tv/fr/videos/120086-124-A"

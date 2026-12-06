@@ -1,0 +1,52 @@
+---
+layout: default
+title: About
+permalink: /about/
+description: "About Dr Jessica Witte, a postdoctoral researcher at the University of Bergen studying how narratives are constructed across novels, medical archives, social media and large language models."
+---
+
+<div class="home flip about-split">
+
+  <nav class="topnav" aria-label="Main">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/research/' | relative_url }}">Research</a>
+  </nav>
+
+  <div class="hero">
+    {% assign about_photo = site.static_files | where: "path", "/public/img/about-banner.jpg" | first %}
+    {% if about_photo %}<img src="{{ '/public/img/about-banner.jpg' | relative_url }}" alt="Jessica Witte seated, looking off to the side and smiling" width="2400" height="1600" fetchpriority="high" decoding="async">{% endif %}
+  </div>
+
+  <main class="sidebar contact">
+    <h1>About</h1>
+    <p class="role"><a href="{{ '/cv.pdf' | relative_url }}">Download my CV (PDF)</a></p>
+
+    <section class="bio">
+      <p class="lede">I study language and narrative&ndash;currently, AI-generated stories&ndash;by developing computational and literary mixed methods.</p>
+
+      <p>This is the section where I introduce myself, and convention dictates I ought to do so by describing my coherent research programme situated within a discipline. But this approach has never worked for me&ndash;not that there's anything wrong with it, but research, like life, is messy and unpredictable.</p>
+
+      <p>Currently, I am a postdoctoral researcher at the University of Bergen, where I am working on the AI STORIES project. Right now, I am running all sorts of experiments with the computer to understand how large language models construct narratives, and why LLM-generated stories are so&hellip;bad/weird/uncanny/surprising and so forth. (If you want to chat about this, please <a href="mailto:jessica.witte@uib.no">get in touch</a>!)</p>
+
+      <p>Methodologically, I find myself forever oscillating between quantitative-computational and qualitative-literary analysis, as each has its own affordances (and constraints). In the past, I have analysed textual data ranging from social media discourse to historical medical archives. You can read some of my work on the <a href="{{ '/research/' | relative_url }}">Research</a> page.</p>
+
+      <p>I have a PhD in literary studies from the University of Illinois at Urbana-Champaign. I started programming during my PhD, which felt like quite the unexpected turn at the time. After I graduated in 2022, I started my first research position at the University of Edinburgh, after which I worked in a research support role at the Edinburgh Futures Institute.</p>
+
+      <p>I have also worked as a running shoe fitting expert, a research assistant, a ghostwriter, a standardised test exam grader, an instructor, a waitress, and a copywriter/editor. I have worked in a few kitchens, lived in four countries, and my creative work has been rejected by at least three major publications.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>I'm open to collaborations, talks and events. The best way to reach me is by email.</p>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:jessica.witte@uib.no">jessica.witte@uib.no</a></dd>
+        <dt>University</dt>
+        <dd><a rel="me" href="https://www.uib.no/finn-ansatte/jessica-claire.witte">UiB staff profile</a></dd>
+        <dt>GitHub</dt>
+        <dd><a rel="me" href="https://github.com/jessicawitte92">jessicawitte92</a></dd>
+      </dl>
+    </section>
+  </main>
+
+</div>

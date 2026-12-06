@@ -50,6 +50,18 @@ h1, h2 { font-weight: 600; }
 .sidebar a { color: var(--side-link); text-decoration: none; }
 .sidebar a:hover { color: var(--brown); text-decoration: underline; }
 
+/* Email + ORCID lines with icons, under the menu */
+.contact-lines {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid rgba(58, 31, 20, .15);
+  font-size: .9rem;
+}
+.contact-lines li { display: flex; align-items: center; gap: .6rem; margin: .55rem 0; }
+.contact-lines .icon { flex: none; width: 1.25rem; height: 1.25rem; color: var(--side-muted); }
+.contact-lines a { overflow-wrap: anywhere; }
+
 .hero img { display: block; width: 100%; height: auto; }   /* phones: whole photo */
 
 /* CV / Contact links, top right */
@@ -87,6 +99,30 @@ h1, h2 { font-weight: 600; }
   .home .topnav { top: 1.5rem; right: 1.75rem; }
 }
 
+/* Flipped layout: photo fills the window, the panel sits on top of it at the right.
+   Remove the word "flip" from <div class="home flip"> in index.html to go back to panel-left. */
+@media (min-width: 60rem) {
+  .home.flip .sidebar {
+    left: auto;
+    right: 0;
+    z-index: 5;
+    box-shadow: -14px 0 32px rgba(40, 20, 10, .28);
+  }
+  .home.flip .hero { margin-left: 0; width: calc(100% - var(--side-width)); }
+}
+
+/* About page: same split as the home page, with a wider text panel on the right.
+   Change --side-width for the panel width; object-position to move the photo crop. */
+.about-split { --side-width: 28rem; }
+.about-split .sidebar { padding: 5rem 1.5rem 3rem; }
+.about-split .hero img { object-position: 40% 40%; }
+@media (min-width: 60rem) {
+  .about-split .sidebar { justify-content: flex-start; padding: 5.5rem 2.25rem 3rem; }
+}
+@media (min-width: 75rem) {
+  .about-split { --side-width: 36rem; }
+}
+
 /* ---------- CV / Contact / 404: plain single column ---------- */
 .cvpage, .content {
   max-width: 50rem;
@@ -108,6 +144,7 @@ h1, h2 { font-weight: 600; }
 .cvpage .role { color: var(--muted); margin: 0 0 1.5rem; }
 
 .bio p { margin: 0 0 1.75rem; }
+.bio .lede { font-size: 1.2rem; line-height: 1.45; color: var(--brown); }
 
 section { margin-bottom: 2rem; }
 
@@ -132,6 +169,15 @@ footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--rul
 footer p { margin: 0; }
 
 .contact dl { grid-template-columns: 8rem 1fr; }
+
+/* Research areas list on the Research page */
+dl.areas { grid-template-columns: 10rem 1fr; margin-bottom: 2rem; }
+dl.areas dt { text-align: left; color: var(--brown); font-weight: 600; font-size: 1rem; }
+
+/* Markdown CV (layout: cv) */
+.cv-md h2 { margin-top: 2rem; }
+.cv-md dd p { margin: 0; }
+.cv-md dl + p { margin-top: 1rem; }
 
 /* Resume-style header: title left, photo top right */
 .cv-head {

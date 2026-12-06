@@ -1,0 +1,61 @@
+---
+layout: default
+title: Research
+permalink: /research/
+description: "Research by Dr Jessica Witte: projects on language models, narrative, text mining and OCR, with links to papers, data and code, plus a full publication list."
+---
+
+<main class="cvpage pubs">
+
+<div class="cv-top">
+  <a class="home-link" href="{{ '/' | relative_url }}">Jessica Witte</a>
+  <nav class="topnav" aria-label="Main">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+  </nav>
+</div>
+
+<h1>Research</h1>
+<p class="role">My research and teaching areas include:</p>
+<dl class="areas">
+  <dt>Digital humanities</dt>
+  <dd>OCR, data management, digital libraries &amp; metadata, network analysis, text &amp; data mining</dd>
+  <dt>Literary studies</dt>
+  <dd>Literary theory, the novel, nineteenth-century literature, gothic literature</dd>
+  <dt>Computational</dt>
+  <dd>LLMs &amp; generative AI, machine learning, natural language processing, web scraping</dd>
+</dl>
+<p class="role">Also on <a rel="me" href="https://scholar.google.com/citations?user=i_Me98YAAAAJ&amp;hl=en">Google Scholar</a>, <a rel="me" href="https://orcid.org/0000-0003-1144-8065">ORCID</a> and <a rel="me" href="https://www.researchgate.net/profile/Jessica-Witte-2">ResearchGate</a>.</p>
+
+<section>
+  <h2>Projects</h2>
+  <dl>
+    {% for p in site.data.projects %}
+    <dt>{{ p.period }}</dt>
+    <dd>
+      <strong>{{ p.title }}</strong>{% if p.meta %}<br><span class="note">{{ p.meta }}</span>{% endif %}
+      <br>{{ p.description }}
+      {% if p.links %}<br>{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}{% endif %}
+    </dd>
+    {% endfor %}
+  </dl>
+</section>
+
+{% for group in site.data.publications %}
+<section>
+  <h2>{{ group.heading }}</h2>
+  <dl>
+    {% for item in group.items %}
+    <dt>{{ item.year }}</dt>
+    <dd>
+      {{ item.authors }}
+      {% if item.plain %}{{ item.title }}{% else %}“{{ item.title }}”{% endif %}{% if item.venue %}. <em>{{ item.venue }}</em>{{ item.detail }}{% endif %}.
+      {% if item.doi %}<a href="https://doi.org/{{ item.doi }}">DOI</a>{% endif %}
+      {% if item.pdf %}{% assign pdf_path = '/public/papers/' | append: item.pdf %}{% assign pdf_file = site.static_files | where: "path", pdf_path | first %}{% if pdf_file %}{% if item.doi %} · {% endif %}<a href="{{ pdf_path | relative_url }}">PDF</a>{% endif %}{% endif %}
+    </dd>
+    {% endfor %}
+  </dl>
+</section>
+{% endfor %}
+
+</main>

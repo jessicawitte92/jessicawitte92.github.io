@@ -1,5 +1,6 @@
-# Keep the CV PDF out of the public repo until it's ready
-cv.pdf
+# Local build output and caches
+.jekyll-cache
+.sass-cache
 
 # Ignore docs files
 _gh_pages

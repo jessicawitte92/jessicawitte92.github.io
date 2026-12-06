@@ -25,7 +25,8 @@ bing_site_verification: ""
 exclude:
   - README.md
   - LICENSE.md
-  - cv.pdf
+  - contact.html
+  - publications.html
   - about.md
   - atom.xml
   - _posts
