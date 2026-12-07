@@ -18,7 +18,7 @@ plugins:
 # Visitor stats: your GoatCounter code, e.g. "jessicawitte" for jessicawitte.goatcounter.com
 goatcounter: "captainhowdy666"
 # Search Console / Bing Webmaster verification strings (the "content" value of their meta tag)
-google_site_verification: ""
+google_site_verification: "EHXwDxL1ZfZ__cXg7TcVrh2FA4TrWYfgYff_-eszF_c"
 bing_site_verification: ""
 
 # Single-page site: keep Hyde's demo content out of the build
