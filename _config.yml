@@ -19,7 +19,7 @@ plugins:
 goatcounter: "captainhowdy666"
 # Search Console / Bing Webmaster verification strings (the "content" value of their meta tag)
 google_site_verification: "EHXwDxL1ZfZ__cXg7TcVrh2FA4TrWYfgYff_-eszF_c"
-bing_site_verification: ""
+bing_site_verification: "B1537AF574704697C128C4F9E5722876"
 
 # Single-page site: keep Hyde's demo content out of the build
 exclude:
